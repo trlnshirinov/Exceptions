@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acern\\source\\repos\\Exceptions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|c:\\users\\acern\\source\\repos\\exceptions\\exceptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|c:\\users\\acern\\source\\repos\\exceptions\\exceptions\\meetingschedules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\meetingschedules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|c:\\users\\acern\\source\\repos\\exceptions\\exceptions\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|c:\\users\\acern\\source\\repos\\exceptions\\exceptions\\exceptions\\wrongdateintervalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\exceptions\\wrongdateintervalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|c:\\users\\acern\\source\\repos\\exceptions\\exceptions\\exceptions\\reserveddateintervalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB83796A-82F6-4AAB-B7B1-D80FAD8C28E6}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\exceptions\\reserveddateintervalexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReservedDateIntervalException.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Exceptions\\ReservedDateIntervalException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\Exceptions\\ReservedDateIntervalException.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Exceptions\\ReservedDateIntervalException.cs*",
+              "RelativeToolTip": "Exceptions\\Exceptions\\ReservedDateIntervalException.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:28:56.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WrongDateIntervalException.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Exceptions\\WrongDateIntervalException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\Exceptions\\WrongDateIntervalException.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Exceptions\\WrongDateIntervalException.cs*",
+              "RelativeToolTip": "Exceptions\\Exceptions\\WrongDateIntervalException.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:59:25.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MeetingSchedules.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\MeetingSchedules.cs",
+              "RelativeDocumentMoniker": "Exceptions\\MeetingSchedules.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\MeetingSchedules.cs*",
+              "RelativeToolTip": "Exceptions\\MeetingSchedules.cs*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwBIAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:44:00.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Meeting.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Meeting.cs",
+              "RelativeDocumentMoniker": "Exceptions\\Meeting.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Meeting.cs",
+              "RelativeToolTip": "Exceptions\\Meeting.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA+wBcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:41:16.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Program.cs",
+              "RelativeDocumentMoniker": "Exceptions\\Program.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\Exceptions\\Exceptions\\Program.cs*",
+              "RelativeToolTip": "Exceptions\\Program.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:40:44.78Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
